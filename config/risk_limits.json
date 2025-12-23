@@ -1,0 +1,13 @@
+{
+  "daily_loss_limit": 120.0,
+  "max_contracts_per_trade": 20,
+  "max_exposure_per_market": 60,
+  "max_trades_per_episode": 120,
+
+  "max_trade_dollars": 2,
+  "max_positions": 5,
+  "min_yes_ask": 1,
+  "max_yes_ask": 20,
+
+  "min_edge_bps": 300
+}

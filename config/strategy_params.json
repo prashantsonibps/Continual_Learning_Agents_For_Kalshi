@@ -1,0 +1,14 @@
+{
+  "mean_reversion": {
+    "enter_edge": 0.06,
+    "lookback": 8
+  },
+  "momentum": {
+    "enter_edge": 0.06,
+    "lookback": 8
+  },
+  "strategy_weights": {
+    "mean_reversion": 1.5114871386449868,
+    "momentum": 3.488512861355013
+  }
+}

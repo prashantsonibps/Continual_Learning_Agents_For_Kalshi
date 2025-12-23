@@ -1,0 +1,15 @@
+.env
+*.env
+logs/*.csv
+logs/*.json
+logs/*.log
+backtest/results/*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+vendor/
+kalshi_private_key.pem

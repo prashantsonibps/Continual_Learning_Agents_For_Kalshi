@@ -8,7 +8,7 @@
     "lookback": 8
   },
   "strategy_weights": {
-    "mean_reversion": 1.5114871386449868,
-    "momentum": 3.488512861355013
+    "mean_reversion": 3.101356012846137,
+    "momentum": 1.8986439871538627
   }
 }

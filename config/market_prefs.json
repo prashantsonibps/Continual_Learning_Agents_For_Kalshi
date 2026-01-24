@@ -1,9 +1,9 @@
 {
   "category_weights": {
-    "crypto": 1.8284693528414335,
-    "macro": 2.0026025773436746,
-    "sports": 2.009993375639831,
-    "weather": 1.1589346941750611
+    "crypto": 2.0508526170722563,
+    "macro": 1.6866052549168822,
+    "sports": 2.0196360023303166,
+    "weather": 1.2429061256805456
   },
   "max_markets_considered": 30,
   "top_k_target_markets": 6
